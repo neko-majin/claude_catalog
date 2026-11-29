@@ -1,5 +1,91 @@
 [
   {
+    "date": "2026-11-29",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "claude.ai から同期されたスキル",
+            "type": "changed"
+          },
+          {
+            "heading": "フロントマターリファレンス",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "オプション 3: ローカル stdio サーバーを追加する",
+            "type": "changed"
+          },
+          {
+            "heading": "別のクライアント向けに書かれたセットアップ手順からサーバーを追加する",
+            "type": "changed"
+          },
+          {
+            "heading": "事前設定された OAuth 認証情報を使用する",
+            "type": "changed"
+          },
+          {
+            "heading": "claude.ai から MCP サーバーを使用する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "フック ハンドラー フィールド",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルとエージェントのフック",
+            "type": "changed"
+          },
+          {
+            "heading": "終了コード出力",
+            "type": "changed"
+          },
+          {
+            "heading": "SessionStart",
+            "type": "changed"
+          },
+          {
+            "heading": "レスポンス スキーマ",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "Web から作成する",
+            "type": "changed"
+          },
+          {
+            "heading": "ルーティンという名前が残っている場所",
+            "type": "changed"
+          },
+          {
+            "heading": "使用クレジットの通知とともにスケジュールタスクがオフになった",
+            "type": "added"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-11-26",
     "kind": "docs",
     "docs": [
