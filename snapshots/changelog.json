@@ -1,5 +1,113 @@
 [
   {
+    "date": "2026-12-01",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "同じ名前のスキルを解決する",
+            "type": "changed"
+          },
+          {
+            "heading": "フロントマターリファレンス",
+            "type": "changed"
+          },
+          {
+            "heading": "ビジュアル出力を生成する",
+            "type": "removed"
+          },
+          {
+            "heading": "Usage",
+            "type": "removed"
+          },
+          {
+            "heading": "What the visualization shows",
+            "type": "removed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "事前設定された OAuth 認証情報を使用する",
+            "type": "changed"
+          },
+          {
+            "heading": "claude.ai から MCP サーバーを使用する",
+            "type": "changed"
+          },
+          {
+            "heading": "ターミナルからコネクタを追加する",
+            "type": "added"
+          }
+        ]
+      },
+      {
+        "key": "settings",
+        "label": "設定",
+        "changes": [
+          {
+            "heading": "読み込まれたものを確認する",
+            "type": "changed"
+          },
+          {
+            "heading": "壊れた設定ファイルを修正する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "フック ハンドラー フィールド",
+            "type": "changed"
+          },
+          {
+            "heading": "レスポンス スキーマ",
+            "type": "changed"
+          },
+          {
+            "heading": "エージェント フックの仕組み",
+            "type": "changed"
+          },
+          {
+            "heading": "エージェント フック設定",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-01",
+    "kind": "diff",
+    "added": [],
+    "updated": [],
+    "removed": [
+      {
+        "name": "convex",
+        "type": "plugin-external"
+      }
+    ]
+  },
+  {
     "date": "2026-11-29",
     "kind": "docs",
     "docs": [

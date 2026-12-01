@@ -1,7 +1,4 @@
 {
   "new": [],
-  "updated": [
-    "plugin-external|bigquery-data-analytics",
-    "plugin-internal|claude-security"
-  ]
+  "updated": []
 }
