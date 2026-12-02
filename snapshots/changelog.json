@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-02",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "各コミットの前にチェックを実行する",
+            "type": "changed"
+          },
+          {
+            "heading": "フロントマターリファレンス",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルのツールを事前承認する",
+            "type": "changed"
+          },
+          {
+            "heading": "サブエージェントでスキルを実行する",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルがトリガーされない",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルのパスが一致しない",
+            "type": "added"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "オプション 3: ローカル stdio サーバーを追加する",
+            "type": "changed"
+          },
+          {
+            "heading": "サーバー上で実行される MCP タスク",
+            "type": "changed"
+          },
+          {
+            "heading": "リモート MCP サーバーで認証する",
+            "type": "changed"
+          },
+          {
+            "heading": "事前設定された OAuth 認証情報を使用する",
+            "type": "changed"
+          },
+          {
+            "heading": "ターミナルからコネクタを追加する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "settings",
+        "label": "設定",
+        "changes": [
+          {
+            "heading": "優先順位の例",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "フック ハンドラー フィールド",
+            "type": "changed"
+          },
+          {
+            "heading": "JSON 出力",
+            "type": "changed"
+          },
+          {
+            "heading": "UserPromptSubmit",
+            "type": "changed"
+          },
+          {
+            "heading": "PostToolUse",
+            "type": "changed"
+          },
+          {
+            "heading": "SubagentStop",
+            "type": "changed"
+          },
+          {
+            "heading": "レスポンス スキーマ",
+            "type": "changed"
+          },
+          {
+            "heading": "停止する前に複数の条件をチェック",
+            "type": "changed"
+          },
+          {
+            "heading": "エージェント フック設定",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-01",
     "kind": "docs",
     "docs": [
