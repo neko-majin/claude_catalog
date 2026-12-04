@@ -1,5 +1,223 @@
 [
   {
+    "date": "2026-12-04",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "Claude API プロジェクトで作業する",
+            "type": "changed"
+          },
+          {
+            "heading": "モノレポとサブディレクトリでスキルを読み込む",
+            "type": "changed"
+          },
+          {
+            "heading": "Cowork とクラウドセッションでスキルを使う",
+            "type": "changed"
+          },
+          {
+            "heading": "claude.ai から同期されたスキル",
+            "type": "changed"
+          },
+          {
+            "heading": "フロントマターリファレンス",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルを呼び出せる対象を制御する",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルのツールを事前承認する",
+            "type": "changed"
+          },
+          {
+            "heading": "Environment",
+            "type": "changed"
+          },
+          {
+            "heading": "Claude のスキルへのアクセスを制限する",
+            "type": "changed"
+          },
+          {
+            "heading": "Claude がスキルに従わなくなる",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "自動再接続",
+            "type": "changed"
+          },
+          {
+            "heading": "長いツール呼び出しの自動バックグラウンド化",
+            "type": "changed"
+          },
+          {
+            "heading": "サーバー上で実行される MCP タスク",
+            "type": "changed"
+          },
+          {
+            "heading": "サーバー作成者向けの MCP タスク",
+            "type": "changed"
+          },
+          {
+            "heading": "claude.ai connector を無効にする",
+            "type": "changed"
+          },
+          {
+            "heading": "Claude Code を MCP サーバーとして使用する",
+            "type": "changed"
+          },
+          {
+            "heading": "特定のツールに対して承認を要求する",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP スキルのセキュリティスキャン",
+            "type": "changed"
+          },
+          {
+            "heading": "組織で MCP スキルをオンにする",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "settings",
+        "label": "設定",
+        "changes": [
+          {
+            "heading": "読み込まれたものを確認する",
+            "type": "changed"
+          },
+          {
+            "heading": "設定の優先順位",
+            "type": "changed"
+          },
+          {
+            "heading": "管理設定の優先順位の例外",
+            "type": "changed"
+          },
+          {
+            "heading": "クラウドセッションの設定",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "Matcher パターン",
+            "type": "changed"
+          },
+          {
+            "heading": "フック ハンドラー フィールド",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルとエージェントのフック",
+            "type": "changed"
+          },
+          {
+            "heading": "終了コード出力",
+            "type": "changed"
+          },
+          {
+            "heading": "JSON 出力",
+            "type": "changed"
+          },
+          {
+            "heading": "SessionStart",
+            "type": "changed"
+          },
+          {
+            "heading": "PreToolUse",
+            "type": "changed"
+          },
+          {
+            "heading": "PostToolUse",
+            "type": "changed"
+          },
+          {
+            "heading": "PermissionDenied",
+            "type": "changed"
+          },
+          {
+            "heading": "Notification",
+            "type": "changed"
+          },
+          {
+            "heading": "SubagentStop",
+            "type": "changed"
+          },
+          {
+            "heading": "TaskCreated",
+            "type": "changed"
+          },
+          {
+            "heading": "TaskCompleted",
+            "type": "changed"
+          },
+          {
+            "heading": "Stop",
+            "type": "changed"
+          },
+          {
+            "heading": "DirectoryAdded",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "github-actions",
+        "label": "GitHub Actions",
+        "changes": [
+          {
+            "heading": "組織向けセットアップ",
+            "type": "changed"
+          },
+          {
+            "heading": "GitHub App 権限",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "Web から作成する",
+            "type": "changed"
+          },
+          {
+            "heading": "コネクタ",
+            "type": "changed"
+          },
+          {
+            "heading": "環境とネットワークアクセス",
+            "type": "changed"
+          },
+          {
+            "heading": "History の下に表示される警告",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-02",
     "kind": "docs",
     "docs": [
