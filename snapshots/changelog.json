@@ -1,5 +1,115 @@
 [
   {
+    "date": "2026-12-05",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "フロントマターリファレンス",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルコンテンツのライフサイクル",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルのツールを事前承認する",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルに引数を渡す",
+            "type": "changed"
+          },
+          {
+            "heading": "Claude のスキルへのアクセスを制限する",
+            "type": "changed"
+          },
+          {
+            "heading": "Claude がスキルに従わなくなる",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "サーバーを削除せずに無効にする",
+            "type": "changed"
+          },
+          {
+            "heading": "サーバー上で実行される MCP タスク",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "フック ハンドラー フィールド",
+            "type": "changed"
+          },
+          {
+            "heading": "終了コード出力",
+            "type": "changed"
+          },
+          {
+            "heading": "JSON 出力",
+            "type": "changed"
+          },
+          {
+            "heading": "SessionStart",
+            "type": "changed"
+          },
+          {
+            "heading": "TaskCompleted",
+            "type": "changed"
+          },
+          {
+            "heading": "ConfigChange",
+            "type": "changed"
+          },
+          {
+            "heading": "ワークスペースの信頼",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "Web から作成する",
+            "type": "changed"
+          },
+          {
+            "heading": "ルーティンという名前が残っている場所",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "diff",
+    "added": [],
+    "updated": [
+      {
+        "name": "agentforce-adlc",
+        "type": "plugin-external"
+      }
+    ],
+    "removed": []
+  },
+  {
     "date": "2026-12-04",
     "kind": "docs",
     "docs": [
