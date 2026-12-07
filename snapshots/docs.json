@@ -113,6 +113,7 @@
       "ターミナルからコネクタを追加する": "8b83df7555d0be092f4995df6fe7267c007e49d5",
       "Connector が Claude Code に到達する方法": "91117bb71e590aee10bb5b35bb78525b49087ba3",
       "Connector tools の組織コントロール": "117112d66102ef573530415253ba9b655cdf0703",
+      "コネクタにファイルを送信する": "287fa497fdd21733d19b6e64967000b14fc4a34f",
       "claude.ai connector を無効にする": "151314c5f4ab3668a2c349280c24a90d09c2b28c",
       "Claude Code を MCP サーバーとして使用する": "e21ca0b1f8f0925c020e09fcacca54ab21ec0e1d",
       "MCP クライアントとしてバックグラウンドコマンドの出力を読み取る": "56cc0a6263871b41e2f78f57e86120bd2da6b0e8",
@@ -147,7 +148,7 @@
       "MCP プロンプトを実行する": "0d58abe2fb63d2d21c0e811eda6839a88fa5a4de",
       "管理対象 MCP 設定": "35d33dd2bad30aa3f683abe2575452f7f01de3f4"
     },
-    "lastChanged": "2026-12-05"
+    "lastChanged": "2026-12-07"
   },
   "settings": {
     "sections": {

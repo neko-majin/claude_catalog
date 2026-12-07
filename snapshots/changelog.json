@@ -1,5 +1,21 @@
 [
   {
+    "date": "2026-12-07",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "コネクタにファイルを送信する",
+            "type": "added"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-05",
     "kind": "docs",
     "docs": [
