@@ -1,5 +1,93 @@
 [
   {
+    "date": "2026-12-08",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "サブエージェントでスキルを実行する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "オプション 1: リモート HTTP サーバーを追加する",
+            "type": "changed"
+          },
+          {
+            "heading": "オプション 2: リモート SSE サーバーを追加する",
+            "type": "changed"
+          },
+          {
+            "heading": "オプション 3: ローカル stdio サーバーを追加する",
+            "type": "changed"
+          },
+          {
+            "heading": "サーバーの管理",
+            "type": "changed"
+          },
+          {
+            "heading": "プラグインが提供する MCP サーバー",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP スキルの承認",
+            "type": "changed"
+          },
+          {
+            "heading": "組織で MCP スキルをオンにする",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP プロンプトを実行する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "settings",
+        "label": "設定",
+        "changes": [
+          {
+            "heading": "組織が強制する内容を確認する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "共通入力フィールド",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "/schedule が \"Unknown command\" を返す",
+            "type": "added"
+          },
+          {
+            "heading": "/schedule returns \"Unknown command\"",
+            "type": "removed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-07",
     "kind": "docs",
     "docs": [
