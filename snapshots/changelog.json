@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-09",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "plugins",
+        "label": "プラグイン",
+        "changes": [
+          {
+            "heading": "プラグインとは何かを理解する",
+            "type": "changed"
+          },
+          {
+            "heading": "マーケットプレイスからプラグインを取得する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "MCP スキルの利用条件",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP スキルのトラブルシューティング",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "settings",
+        "label": "設定",
+        "changes": [
+          {
+            "heading": "管理設定の優先順位の例外",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-08",
     "kind": "docs",
     "docs": [
