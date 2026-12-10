@@ -16,7 +16,7 @@
       "プロジェクト外のディレクトリからスキルを読み込む": "da213d051d1af4a130d91fe6aef833d3b7783e62",
       "同じ名前のスキルを解決する": "9f6e2b48443f4ba6312c5130c7c8332f36fdc0cc",
       "Cowork とクラウドセッションでスキルを使う": "2c512f10c5332654f2d9fe84c0b324635f0d2090",
-      "claude.ai から同期されたスキル": "a3a2d29e803b0ed16daa9fc929823799be43a154",
+      "claude.ai から同期されたスキル": "0ab4d6f949dc5141595f15c17a540c8a2862154e",
       "MCP サーバーからのスキル": "4f713e8fb9e976b9aae2e1986b83539b7c1ff98b",
       "セッション中にスキルを編集する": "3abd14bdfc0b78f6cee0d83440c0484d2d353ae1",
       "スキルを削除する": "fc86b52a18db9cb6a340c2cf03d01ec82802e6f2",
@@ -51,7 +51,7 @@
       "個人スキルが消えた": "8fb70acf4083c79ed487b81eace3f0b5c3d79cee",
       "関連リソース": "57f83da42555be24a3f8a44ad5594df9f7cada89"
     },
-    "lastChanged": "2026-12-08"
+    "lastChanged": "2026-12-10"
   },
   "plugins": {
     "sections": {
@@ -84,9 +84,9 @@
       "ツールの動的な更新": "daaa533b7192edbe64b12bead341c0e314568357",
       "自動再接続": "2e1cf69e39a8a05c6dda6c87458e8dbf0a7fc36e",
       "チャネルでメッセージをプッシュする": "eed815d81e335d6433d556613595cf6f445fa7d9",
-      "MCP ツール呼び出しの時間制限": "4530fc3c89a2b7e0a3ccf2f2b0ba8c177bc4e3cb",
-      "長いツール呼び出しの自動バックグラウンド化": "28b37d7225dc1c24f9c82a7664bf77050e26deb4",
-      "サーバー上で実行される MCP タスク": "ab45d717011a01160299d1c68d7c40fc363d64e6",
+      "MCP ツール呼び出しの時間制限": "39193ad7869e1c018986db4d3a49d0a735d51ee6",
+      "長いツール呼び出しの自動バックグラウンド化": "46e8555a6a87c3720110f4d4ae15f45b699cbec2",
+      "サーバー上で実行される MCP タスク": "c5760ae7ee4ae72f54aa7a2e47d6a7dd4eecd53b",
       "サーバー作成者向けの MCP タスク": "0c83d82a8079bf9563130fda3ae41a5507a07eb5",
       "プラグインが提供する MCP サーバー": "c6953ab36dfc4821574247d481a465f47f5da2d0",
       "MCP インストールスコープ": "9be3e10d61a458dc64688815fa030a169211b587",
@@ -109,11 +109,11 @@
       "ヘッダーを必要とするゲートウェイの背後にある MCP サーバーにサインインする": "f44f79f06079f649c35941572bf28ffa9106ec34",
       "JSON 設定から MCP サーバーを追加する": "c05d8060e9df53e9222d5ccd6a1c0760c582b12c",
       "Claude Desktop から MCP サーバーをインポートする": "6805edc0cfb6503078f4276f2491f57984d58e71",
-      "claude.ai から MCP サーバーを使用する": "fb970cfdfd81d12d3e7ae21ddd2180f2661f60e5",
-      "ターミナルからコネクタを追加する": "8b83df7555d0be092f4995df6fe7267c007e49d5",
+      "claude.ai から MCP サーバーを使用する": "c64519ee4cd2ce70b888c6838d7d228aaab1ecb3",
+      "ターミナルからコネクタを追加する": "2c0e3a6f6a8caa9bf9ca1d7ed9f2be9fe39a0648",
       "Connector が Claude Code に到達する方法": "91117bb71e590aee10bb5b35bb78525b49087ba3",
       "Connector tools の組織コントロール": "117112d66102ef573530415253ba9b655cdf0703",
-      "コネクタにファイルを送信する": "287fa497fdd21733d19b6e64967000b14fc4a34f",
+      "コネクタにファイルを送信する": "cdbecff514795edc90953b306066c78953f951a0",
       "claude.ai connector を無効にする": "151314c5f4ab3668a2c349280c24a90d09c2b28c",
       "Claude Code を MCP サーバーとして使用する": "e21ca0b1f8f0925c020e09fcacca54ab21ec0e1d",
       "MCP クライアントとしてバックグラウンドコマンドの出力を読み取る": "56cc0a6263871b41e2f78f57e86120bd2da6b0e8",
@@ -134,7 +134,7 @@
       "MCP サーバーのスキルを使用する": "1a7fb9057fdf58ceffb917e1dcf5537d4f399154",
       "MCP スキルを名前で検索して呼び出す": "da00ab89afe9a7ca48c00929b1cd1cc68c05f96a",
       "MCP スキルの承認": "845288cd975fe800b2ea70aaaca8d5982bfbe514",
-      "MCP スキルのセキュリティスキャン": "f5a465ff25113bd4c76589f69355c5b4ee0ba5fb",
+      "MCP スキルのセキュリティスキャン": "a19dbd626cd09df568848e1038f4f93eda02da18",
       "MCP スキルの利用条件": "4db0d836e1659a15ff5700fd1e858467aaa783fe",
       "MCP スキルの制限": "7a2ee3889e4b95320b902d9473a0a3fe6aa03269",
       "組織で MCP スキルをオンにする": "18e049e0f35388dac7258b3ac8adf98e092b804b",
@@ -148,7 +148,7 @@
       "MCP プロンプトを実行する": "cf74e36e5e04899e06f8cabf65fe052274d2365b",
       "管理対象 MCP 設定": "35d33dd2bad30aa3f683abe2575452f7f01de3f4"
     },
-    "lastChanged": "2026-12-09"
+    "lastChanged": "2026-12-10"
   },
   "settings": {
     "sections": {
@@ -180,18 +180,18 @@
     "sections": {
       "（冒頭）": "c8d662867d685617c5ea8fd700244794b28c9046",
       "フック ライフサイクル": "0d7ce910eefb9c2b4cf19c0a765adba66ea01f27",
-      "フックがどのように解決されるか": "4a68c543c49337417f4332997b8ef1fe9df5d596",
+      "フックがどのように解決されるか": "411852e7572866bc739d3fff07e6b8856c83d1df",
       "設定": "3c917fee3fff4437bbd785bc1ff7c201e951c7e2",
       "フック位置": "7c87db3436422e0558a5e20c9e200318c5f8615b",
       "Matcher パターン": "4e29f840a0b4fa48cdf25b79f24b84cfe97bf1fe",
-      "フック ハンドラー フィールド": "93e0387c8efbbeaf967b5951b6f5b22fd10a4f23",
+      "フック ハンドラー フィールド": "5d964ded8105bf0ad6c5121f3c5be32dcaec51f2",
       "パスでフック スクリプトを参照": "20b1593e8f92f0167a28706c42231f7c3e4b2d5c",
       "スキルとエージェントのフック": "a8a111c37d53b57c56e53065cfde69c15b4f5bf1",
       "/hooks メニュー": "021def84ee404b4dde673c4496092e9118f286aa",
       "フックを無効化または削除": "7b760869b64c142e4c44245ce93a24c9506b08a6",
       "フック入出力": "2a640677bf4d61e535b354c820943c0898bc977c",
       "共通入力フィールド": "84f61f5ea72624e304032548c8cc2ef1ca5b67f4",
-      "終了コード出力": "31cfcd4fc150224e39f44a03618481ee8208c80c",
+      "終了コード出力": "1de745b9b8ecdc54695c7a63a668bfcdaab5ab73",
       "HTTP レスポンス処理": "080644d1a7d67bb52e7c497c2847f4435aa00ef7",
       "JSON 出力": "24be726639749f8602cd8a114be93754a780d7db",
       "フックイベント": "9f560b7f0a958b6e7e72849f3f833433a0a5b809",
@@ -213,7 +213,7 @@
       "SubagentStop": "207d408443c2dcf6f2352f2fe5cd866efe3ffa67",
       "TaskCreated": "39354c26b052ef7d284e2ed3ff53811d7f995c5d",
       "TaskCompleted": "afe7de4a9c1a312c4822b701939509d32627f5c2",
-      "Stop": "0588e1da412100ec5a47613f43c9d056dd1907dd",
+      "Stop": "8650e670ad9404cd2b2f2983b1825547ba7c6209",
       "StopFailure": "8ec32b47c9faecc3e09c27b180637899598a9939",
       "TeammateIdle": "8ed36b78c592905b0dee62457ce2afa7102b459e",
       "ConfigChange": "49bf12719a343c32a76378a544377f455779d686",
@@ -224,10 +224,10 @@
       "WorktreeRemove": "fba4f086e68229c177e37558c55507d0ca7815ed",
       "PreCompact": "200a564fce443e23cc9eaf79275435a3087e218c",
       "PostCompact": "09f26bfe671e012c3cfd6485bb65b642b1015beb",
-      "PreModelSwitch": "93d0f929d3a928a83085fc88f34ced0ea0a898ef",
+      "PreModelSwitch": "4d6e145b383dd759a3113051683dec820ce19552",
       "PostModelSwitch": "dcdc21646c507da7413d5356a57486d90f57b315",
       "SessionEnd": "0f9580315c4581655bddd1d65ab9ea6923ae4041",
-      "Elicitation": "98955b6267da4ac5936e408af3087c607715a48a",
+      "Elicitation": "b71e1d6b4c7aabc6bd6e472421ee1a3b05623997",
       "ElicitationResult": "5b3fd9e8f683554797607a3a64db62a46823b89c",
       "プロンプト ベースのフック": "476b8b5661269b8e0fc1f9dc8cae46d8645b6144",
       "プロンプト ベースのフックの仕組み": "208445e4a15749732b21ab8da0c0348906999695",
@@ -250,7 +250,7 @@
       "PowerShell フックでパスによってスクリプトを参照する": "3ab7f3df7bf48ae256bee65c6e7d8b8e61e542af",
       "フックをデバッグ": "d4760d003a58ca9272c38cb738785815488c3223"
     },
-    "lastChanged": "2026-12-08"
+    "lastChanged": "2026-12-10"
   },
   "github-actions": {
     "sections": {
@@ -286,17 +286,17 @@
   },
   "routines": {
     "sections": {
-      "（冒頭）": "7f520aebc67c63877416160ac5c0cb788b2daef9",
+      "（冒頭）": "28506a542c915b64e5a5b6a707f10852c73bbf0d",
       "ユースケースの例": "dbe1bbc1bc744784a51721fe5ea95ce019e663af",
-      "スケジュールタスクを作成する": "a8170da05c05dc65991819ccb15acdb4235f0db7",
-      "Web から作成する": "15d013efb17fd66a507915abc0ee5fb458ec1500",
+      "スケジュールタスクを作成する": "b68cfc16a1a3215a8665ec7518163d0310f0c5b7",
+      "Web から作成する": "4ebc1865dfb5097f893f75c777e2a526e737dcfc",
       "CLI から作成する": "6f2a5451513236f66d966dd5b5c6df5a76cac279",
       "トリガーを設定する": "8af1541f65899ec7cc07e1135651cec879ecdb87",
       "スケジュールトリガーを追加する": "906251e247bcca7e7b946636d8ae039a916f333f",
       "API トリガーを追加する": "658e4eb495cd802506c499b373009b07e4eb1b37",
       "GitHub トリガーを追加する": "69fc9714634b8b4651c14225704294a22317e585",
       "スケジュールタスクを管理する": "2055cd9e8b8eff394e94529fba39969db7098907",
-      "実行を表示して操作する": "0fc86510fc1d3d1c2545573ea696baf330440d0c",
+      "実行を表示して操作する": "d14c36966a11a77a6033b12560764f168bdb7a89",
       "スケジュールタスクを編集して制御する": "0a796aad8a457aaf22590bfee1b57ade561e9ee0",
       "CLI からスケジュールタスクを管理する": "14605439d86299ecac58558ee0e80eae2815339e",
       "リポジトリとブランチの権限": "2a55e3d1dc7a775ac5bf3311ded5974f26368c01",
@@ -305,15 +305,15 @@
       "実行が確認なしでアーティファクトを公開する場合": "f00b0c94843ed24c6c39481029f349e4c804deea",
       "環境とネットワークアクセス": "3c0eb23c4e6ba42734b5f30305a342b704fda167",
       "使用量と制限": "564e7651e2c37d7344763f25ff78d97fe025f285",
-      "ルーティンという名前が残っている場所": "109822105d49cda828c36ac94144c18729bbac85",
+      "ルーティンという名前が残っている場所": "960663bb3d7a6efed86a4f6bf1c0bb655e56ee8f",
       "トラブルシューティング": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "/schedule が \"Unknown command\" を返す": "80f51d2d2f8c88c7ce2b7694cf0d1630ec30e1e0",
-      "組織でスケジュールタスクがオフになっている": "b7810a6bd61e94c2af2ed10870d12ba8dad4bfdb",
+      "/schedule が \"Unknown command\" を返す": "2739998ade92d34a51cdff063ff1839b429fd0af",
+      "組織でスケジュールタスクがオフになっている": "ad4752cab8f4ab9b84993043846243e7ce05f380",
       "使用クレジットの通知とともにスケジュールタスクがオフになった": "a4889979c4ebc7566d4c623200565ccc303b1ca2",
       "History の下に表示される警告": "337b6120a3f7fa2c15288d975ca3447023214d84",
       "関連リソース": "fbdf159332f0a1f6e7830c076a23fa25153ac282"
     },
-    "lastChanged": "2026-12-08"
+    "lastChanged": "2026-12-10"
   },
   "slack": {
     "sections": {
