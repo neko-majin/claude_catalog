@@ -1,5 +1,199 @@
 [
   {
+    "date": "2026-12-11",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          },
+          {
+            "heading": "/doctor でセットアップを確認する",
+            "type": "changed"
+          },
+          {
+            "heading": "フロントマターリファレンス",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルのツールを事前承認する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "plugins",
+        "label": "プラグイン",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          },
+          {
+            "heading": "オプション 3: ローカル stdio サーバーを追加する",
+            "type": "changed"
+          },
+          {
+            "heading": "サーバー上で実行される MCP タスク",
+            "type": "changed"
+          },
+          {
+            "heading": "スコープの階層と優先順位",
+            "type": "changed"
+          },
+          {
+            "heading": "Connector が Claude Code に到達する方法",
+            "type": "changed"
+          },
+          {
+            "heading": "claude.ai connector を無効にする",
+            "type": "changed"
+          },
+          {
+            "heading": "組織で MCP スキルをオンにする",
+            "type": "changed"
+          },
+          {
+            "heading": "プラグインスキルと MCP スキルのどちらを使うかを選択する",
+            "type": "added"
+          }
+        ]
+      },
+      {
+        "key": "settings",
+        "label": "設定",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          },
+          {
+            "heading": "リポジトリから個人設定を除外する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          },
+          {
+            "heading": "フック ライフサイクル",
+            "type": "changed"
+          },
+          {
+            "heading": "フックがどのように解決されるか",
+            "type": "changed"
+          },
+          {
+            "heading": "Matcher パターン",
+            "type": "changed"
+          },
+          {
+            "heading": "フック ハンドラー フィールド",
+            "type": "changed"
+          },
+          {
+            "heading": "終了コード出力",
+            "type": "changed"
+          },
+          {
+            "heading": "JSON 出力",
+            "type": "changed"
+          },
+          {
+            "heading": "PostToolUse",
+            "type": "changed"
+          },
+          {
+            "heading": "Stop",
+            "type": "changed"
+          },
+          {
+            "heading": "Interrupt",
+            "type": "added"
+          },
+          {
+            "heading": "PreModelSwitch",
+            "type": "changed"
+          },
+          {
+            "heading": "プロンプト ベースのフック",
+            "type": "changed"
+          },
+          {
+            "heading": "エージェント フックの仕組み",
+            "type": "changed"
+          },
+          {
+            "heading": "エージェント フック設定",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "github-actions",
+        "label": "GitHub Actions",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          },
+          {
+            "heading": "スケジュールで実行",
+            "type": "changed"
+          },
+          {
+            "heading": "CLI 引数を渡す",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          },
+          {
+            "heading": "/schedule が \"Unknown command\" を返す",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "slack",
+        "label": "Slack",
+        "changes": [
+          {
+            "heading": "（冒頭）",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-10",
     "kind": "docs",
     "docs": [
