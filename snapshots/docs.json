@@ -14,15 +14,15 @@
       "スキルの読み込み場所を選ぶ": "32d34fbd2eb64e88116abac55d57323ebe666da5",
       "モノレポとサブディレクトリでスキルを読み込む": "ae07af7ebd8f5d2d3132e465cefc892ea31d790b",
       "プロジェクト外のディレクトリからスキルを読み込む": "da213d051d1af4a130d91fe6aef833d3b7783e62",
-      "同じ名前のスキルを解決する": "9f6e2b48443f4ba6312c5130c7c8332f36fdc0cc",
+      "同じ名前のスキルを解決する": "b15449ae34c578956757b6d9769525374d334c35",
       "Cowork とクラウドセッションでスキルを使う": "2c512f10c5332654f2d9fe84c0b324635f0d2090",
-      "claude.ai から同期されたスキル": "a1265bb392ad15f961a384850ef9d9f6e1387e2d",
+      "claude.ai から同期されたスキル": "84ac583689f9144b46b22de2e9be57160882c450",
       "MCP サーバーからのスキル": "2b11d91a3c8c419ee17b6eaf08801a828cb52535",
       "セッション中にスキルを編集する": "3abd14bdfc0b78f6cee0d83440c0484d2d353ae1",
-      "スキルを削除する": "fc86b52a18db9cb6a340c2cf03d01ec82802e6f2",
+      "スキルを削除する": "432b35cf711b8f14937b11be13f7a52a0a28e03f",
       "スキルを設定する": "736d53a38da48487018efc12689aac2f5b551233",
       "スキルコンテンツの種類": "237f205c4c70cd16329f5fdeeee5e30c272f2cf1",
-      "フロントマターリファレンス": "01ce3b10bcd75a40587df91d863ba08c26b56e39",
+      "フロントマターリファレンス": "cfc98e0b048776631ddc1962d2a3dafce37ea51f",
       "サポートファイルを追加する": "fb17a9c7c49b76dee4b273b2d6ecfaed4a9e8dec",
       "Additional resources": "0d8bd976388ba9ead14d996e5bdad3f4e634546e",
       "スキルを呼び出せる対象を制御する": "cd1c1aba1d0fe2ead62ae6c9cec3bf7d08b24508",
@@ -35,7 +35,7 @@
       "Your task": "8de8319f800ad1c547e2f4d7864c51fea2c1ffa0",
       "Environment": "520427326393e930b782ecf2dec93abc28fd0575",
       "サブエージェントでスキルを実行する": "4664109edfb1f04a54dee14ba72d41c4c8a8bb80",
-      "Claude のスキルへのアクセスを制限する": "5d1998d3547c64c232ac4e79f69d7bad0d693219",
+      "Claude のスキルへのアクセスを制限する": "c22640f08b90ec0894ba6d42779dcec3f8b88913",
       "設定からスキルの表示を上書きする": "f725e72792f731414e64a6f9d035a3026abf0861",
       "使用されていないスキルを見つける": "ec7463463ad607ffa7d2b1620bcda16c587446f0",
       "スキルを評価して反復する": "587336db2e3542a3d91612575f3b1b0ececb0735",
@@ -48,10 +48,10 @@
       "Claude がスキルに従わなくなる": "00ff6901b9ba270c04690d3219816b635f19c0ce",
       "スキルの説明が短くカットされている": "a3da613835e4f00b2c0b3193870ba2510e9c730b",
       "スキルの説明の山括弧が &lt; と &gt; として表示される": "7906507850dc5f5592dff8b34d98712e4c6e5cd7",
-      "個人スキルが消えた": "8fb70acf4083c79ed487b81eace3f0b5c3d79cee",
+      "個人スキルが消えた": "94fc1e350176fc71a12bfd2d5c306879d045b038",
       "関連リソース": "af08af9ba3f2e23ababff8c7a0f7c6c4086553c5"
     },
-    "lastChanged": "2026-12-15"
+    "lastChanged": "2026-12-16"
   },
   "plugins": {
     "sections": {
@@ -76,14 +76,15 @@
       "オプション 1: リモート HTTP サーバーを追加する": "25bab28de846f0e673836236713a0055108305d5",
       "オプション 2: リモート SSE サーバーを追加する": "cebf84cd44f28ebfd72d6e5d90a194a15b5ff0f6",
       "オプション 3: ローカル stdio サーバーを追加する": "9ad68a8459bfb33618a09f5ec11862324df783db",
-      "オプション 4: リモート WebSocket サーバーを追加する": "550cf5b3a925523a731760a1f82a6213ae1aca2b",
+      "オプション 4: リモート WebSocket サーバーを追加する": "8110fa49b6c48adc9ba16c3f94cc31b4b69c554c",
       "別のクライアント向けに書かれたセットアップ手順からサーバーを追加する": "bbd6534d8f0bb729a0823cd8433874bd1150fde0",
       "サーバーの管理": "363c0e0d56df46aea6d6f10e51057085645e7f4c",
       "サーバーを削除せずに無効にする": "cad53cacccc02b0e5d9502c190da3655ae5871f6",
-      "MCP クライアントランタイム": "7a125158dbdb5b06f4997bd6d013d29e3b215526",
+      "MCP クライアントランタイム": "c69ac19aea29412a969b52f10557f7cba030272d",
       "ツールの動的な更新": "daaa533b7192edbe64b12bead341c0e314568357",
       "自動再接続": "61db6f6dd48184316bb7c55ca7d0253522e2367a",
-      "チャネルでメッセージをプッシュする": "1e2e881ea9449426ab98e10b94d799968fb75fc0",
+      "チャネルでメッセージをプッシュする": "01db1c22d53dca88eac734b01370e80b39846af4",
+      "MCP サーバーからのイベントをサブスクライブする": "3a86310d5e17b722f8e455570a162847b9350035",
       "MCP ツール呼び出しの時間制限": "39193ad7869e1c018986db4d3a49d0a735d51ee6",
       "長いツール呼び出しの自動バックグラウンド化": "46e8555a6a87c3720110f4d4ae15f45b699cbec2",
       "サーバー上で実行される MCP タスク": "2a482802ea52ac9a526db0d10e0a95c7e45cb2a4",
@@ -121,7 +122,7 @@
       "特定のツールの制限を引き上げる": "28cab72a52e5794a3bac77ad64628cc06b762bd6",
       "ツール結果内の画像": "b092bfce007b1c3e950a5ab6efaf37a6c7d4162b",
       "ルートレベルのコンビネータを持つツール入力スキーマ": "94a9748e6f5ec05f7b82faef2be35a26a472b0bd",
-      "無効な入力スキーマを持つツール": "aefccc3bfcea98734a3c8c5bb6f617ad7420a0d6",
+      "無効な入力スキーマを持つツール": "07501a93ed3154de4625a884ad8db987bf51ffd6",
       "API が入力スキーマを拒否するツール": "72551eaa60bd753d731aa878432c7798097c61cc",
       "名前が 128 文字を超えるツール": "304e01b83a651dd94814c68662f4997450b4f18e",
       "特定のツールに対して承認を要求する": "991a265ac0f75084cc3fa3e39ed8dc8dd227432c",
@@ -149,7 +150,7 @@
       "MCP プロンプトを実行する": "cf74e36e5e04899e06f8cabf65fe052274d2365b",
       "管理対象 MCP 設定": "35d33dd2bad30aa3f683abe2575452f7f01de3f4"
     },
-    "lastChanged": "2026-12-15"
+    "lastChanged": "2026-12-16"
   },
   "settings": {
     "sections": {
@@ -158,12 +159,12 @@
       "各設定ファイルのスコープを比較する": "b5dafe063ec4aa322069f5bed1dd0bf2793e6fdb",
       "設定ファイルを見つけるか作成する": "85f043216c5decdf9bfb9a5618e04af55e5e9fe7",
       "チームと設定を共有する": "0007db117769a17415eb9c7606712aedd4c29318",
-      "リポジトリから個人設定を除外する": "e001dcfbae13725be2f48b8fcec0bbf0b6044a37",
+      "リポジトリから個人設定を除外する": "8660d86a573b3b5c922b68ceb097c34c2ece6701",
       "組織が強制する内容を確認する": "67a0da447225ce57006dc14c2e709d7339596d43",
       "設定を変更する": "013acdf4897ae7a9a7bf5a9124fe900d934a3c6b",
       "/config メニューを使用する": "8ccbcf5b2d6c30db9e5dda105ec270e0b20679a2",
       "設定ファイルを編集する": "75ead25b9fd5cee700877510f328792e9e4338f9",
-      "1 つのセッションの設定を変更する": "c174125a7ba73308b07e7a0acd59d7c5186fd5e6",
+      "1 つのセッションの設定を変更する": "24336f14598baf009db9fff97308e1a1bc0ced7d",
       "編集がいつ有効になるか": "3c05747e3ffead69422b9b874e66fa009c40a052",
       "読み込まれたものを確認する": "7d5856b1f87ea458fa93dda6a7a17fe532450971",
       "壊れた設定ファイルを修正する": "85779dd77a08f9cb3857b584bfc583946bc8e5e1",
@@ -172,10 +173,10 @@
       "優先順位の例": "f535f563612c96d3260cfc9dd41b4a8b820f40c0",
       "適用されない設定のトラブルシューティング": "d42c0f2a342d7ac9cb33911110d949864fdf71ab",
       "管理設定の優先順位の例外": "baa7b5c832b4a500010c5e9a1ff267bbc6c5bd9a",
-      "クラウドセッションの設定": "70b7a4b8e34a9735fa11dcad935482ec03fbbaf6",
+      "クラウドセッションの設定": "40b41c9f504a9f6075f760af160929f12ef808c0",
       "次は何か": "d79934845ceb5e18d5c52a5bd18fa8c762777216"
     },
-    "lastChanged": "2026-12-11"
+    "lastChanged": "2026-12-16"
   },
   "hooks": {
     "sections": {
@@ -198,12 +199,12 @@
       "フックイベント": "9f560b7f0a958b6e7e72849f3f833433a0a5b809",
       "SessionStart": "ef4370e750f3d89b811f1657ac09ccb49f878a3e",
       "Setup": "81e991bd191d6b4baa0fdf3613779ea7ddffedc8",
-      "InstructionsLoaded": "2005930219e1af20295ab13953ead1ba532ebed6",
-      "UserPromptSubmit": "01bd99b5ced00afe60b0cd68c5827abc379e6765",
+      "InstructionsLoaded": "b7b328e9be1ea107d9eb98a70aa4baa4c2bc9ef9",
+      "UserPromptSubmit": "7c6b29ec37b3b3aea0e4bc468076f670bdfbad92",
       "UserPromptExpansion": "7621234c349ea1adaaafec57a641b819bfd7bcd5",
       "PreSkillShellCommand": "f085912e14f9418e68c6fe0fff61d09124eb39cf",
       "MessageDisplay": "58fea42f27a9c2f4587bb3ff64ee703139e70a16",
-      "PreToolUse": "6d14335873edc4aae6e4c12b132caefcc4a12f5b",
+      "PreToolUse": "4439973462171c0a73ccbd164772ff0911c94e2e",
       "PermissionRequest": "85b1e6cabbfed37f184fd35f10d727ed7f4d98cb",
       "PostToolUse": "49fa8fc881577bd6f2ffb0f3410a0573c9daf2f1",
       "PostToolUseFailure": "484b362ab9664cbc63753ca903ea261fde8b5da2",
@@ -252,7 +253,7 @@
       "PowerShell フックでパスによってスクリプトを参照する": "3ab7f3df7bf48ae256bee65c6e7d8b8e61e542af",
       "フックをデバッグ": "d4760d003a58ca9272c38cb738785815488c3223"
     },
-    "lastChanged": "2026-12-15"
+    "lastChanged": "2026-12-16"
   },
   "github-actions": {
     "sections": {
@@ -299,7 +300,7 @@
       "GitHub トリガーを追加する": "69fc9714634b8b4651c14225704294a22317e585",
       "スケジュールタスクを管理する": "2055cd9e8b8eff394e94529fba39969db7098907",
       "実行を表示して操作する": "d14c36966a11a77a6033b12560764f168bdb7a89",
-      "スケジュールタスクを編集して制御する": "0a796aad8a457aaf22590bfee1b57ade561e9ee0",
+      "スケジュールタスクを編集して制御する": "22518622819287bcb84718891814268485acbcbf",
       "CLI からスケジュールタスクを管理する": "14605439d86299ecac58558ee0e80eae2815339e",
       "リポジトリとブランチの権限": "2a55e3d1dc7a775ac5bf3311ded5974f26368c01",
       "コネクタ": "938061c36610089eaad58134dd285badbca3cdce",
@@ -315,7 +316,7 @@
       "History の下に表示される警告": "337b6120a3f7fa2c15288d975ca3447023214d84",
       "関連リソース": "fbdf159332f0a1f6e7830c076a23fa25153ac282"
     },
-    "lastChanged": "2026-12-15"
+    "lastChanged": "2026-12-16"
   },
   "slack": {
     "sections": {

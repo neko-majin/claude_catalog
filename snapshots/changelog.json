@@ -1,5 +1,113 @@
 [
   {
+    "date": "2026-12-16",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "同じ名前のスキルを解決する",
+            "type": "changed"
+          },
+          {
+            "heading": "claude.ai から同期されたスキル",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルを削除する",
+            "type": "changed"
+          },
+          {
+            "heading": "フロントマターリファレンス",
+            "type": "changed"
+          },
+          {
+            "heading": "Claude のスキルへのアクセスを制限する",
+            "type": "changed"
+          },
+          {
+            "heading": "個人スキルが消えた",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "オプション 4: リモート WebSocket サーバーを追加する",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP クライアントランタイム",
+            "type": "changed"
+          },
+          {
+            "heading": "チャネルでメッセージをプッシュする",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP サーバーからのイベントをサブスクライブする",
+            "type": "added"
+          },
+          {
+            "heading": "無効な入力スキーマを持つツール",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "settings",
+        "label": "設定",
+        "changes": [
+          {
+            "heading": "リポジトリから個人設定を除外する",
+            "type": "changed"
+          },
+          {
+            "heading": "1 つのセッションの設定を変更する",
+            "type": "changed"
+          },
+          {
+            "heading": "クラウドセッションの設定",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "InstructionsLoaded",
+            "type": "changed"
+          },
+          {
+            "heading": "UserPromptSubmit",
+            "type": "changed"
+          },
+          {
+            "heading": "PreToolUse",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "スケジュールタスクを編集して制御する",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-15",
     "kind": "docs",
     "docs": [
