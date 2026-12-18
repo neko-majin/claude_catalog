@@ -87,7 +87,7 @@
       "MCP サーバーからのイベントをサブスクライブする": "889051765c4898d490d8e49fcc1f25832653b0ad",
       "MCP ツール呼び出しの時間制限": "39193ad7869e1c018986db4d3a49d0a735d51ee6",
       "長いツール呼び出しの自動バックグラウンド化": "46e8555a6a87c3720110f4d4ae15f45b699cbec2",
-      "サーバー上で実行される MCP タスク": "6c4de4e18d12ff037af87148f8759c6a486b2418",
+      "サーバー上で実行される MCP タスク": "76ee04c15f794dcf3a30cc8f5a4cedac1292bfb2",
       "サーバー作成者向けの MCP タスク": "0c83d82a8079bf9563130fda3ae41a5507a07eb5",
       "プラグインが提供する MCP サーバー": "45d2bda698c57092557d43670715f414e2e96e30",
       "MCP インストールスコープ": "9be3e10d61a458dc64688815fa030a169211b587",
@@ -133,7 +133,7 @@
       "MCP リソースを使用する": "8d3501effc2174e25265f93832c35bf9b3c46c0c",
       "MCP リソースを参照する": "c8c61200ec4a835cd4dda60f79a1c4d5082f16ae",
       "MCP サーバーのスキルを使用する": "1a7fb9057fdf58ceffb917e1dcf5537d4f399154",
-      "MCP スキルを名前で検索して呼び出す": "da00ab89afe9a7ca48c00929b1cd1cc68c05f96a",
+      "MCP スキルを名前で検索して呼び出す": "a2f77d2ba413bddf815abd54058db02ebb2b4c93",
       "MCP スキルの承認": "ecf40f260d26fcba5e66d4a9de4dbff9a02015bc",
       "MCP スキルのセキュリティスキャン": "210ef3fc4bb8da70760d2cfed4ab18dfa353b1b5",
       "MCP スキルの利用条件": "6dd57744a469b0a6b262bf24df9c46a66e2063da",
@@ -150,7 +150,7 @@
       "MCP プロンプトを実行する": "cf74e36e5e04899e06f8cabf65fe052274d2365b",
       "管理対象 MCP 設定": "35d33dd2bad30aa3f683abe2575452f7f01de3f4"
     },
-    "lastChanged": "2026-12-17"
+    "lastChanged": "2026-12-18"
   },
   "settings": {
     "sections": {
@@ -185,14 +185,14 @@
       "フックがどのように解決されるか": "b4c6bd3045e60073b317fab017d565b1cd0cfeab",
       "設定": "3c917fee3fff4437bbd785bc1ff7c201e951c7e2",
       "フック位置": "7c87db3436422e0558a5e20c9e200318c5f8615b",
-      "Matcher パターン": "127713fd389604e4b6658ef3c3e8e29c310c76bb",
+      "Matcher パターン": "7c3c9dfd4b40b7c067469e85df0467d1b2d6d8c2",
       "フック ハンドラー フィールド": "67e50eee933519a57feb2691c9b22d56d1f3c37b",
       "パスでフック スクリプトを参照": "6c7b45434ee30cc796813e76b1ba73cb980f7e4b",
       "スキルとエージェントのフック": "a8a111c37d53b57c56e53065cfde69c15b4f5bf1",
       "/hooks メニュー": "74ccdc36ca5e97092752ab5bb4f74cf4c5f75b49",
       "フックを無効化または削除": "7b760869b64c142e4c44245ce93a24c9506b08a6",
       "フック入出力": "6b077f4b2556b1b1e4f78ca96fb0ade5146cb4ba",
-      "共通入力フィールド": "2a7703c7cb26924c547be3fb34c7b11997af68bc",
+      "共通入力フィールド": "0073d5f4db0290fde8507d14c41362888aebe12e",
       "終了コード出力": "fde4b8862d5b0b04f39e1606dd6a915582938e93",
       "HTTP レスポンス処理": "080644d1a7d67bb52e7c497c2847f4435aa00ef7",
       "JSON 出力": "6e10ead4732cd5ea1cfe14a4e038a7f0e964bc14",
@@ -253,7 +253,7 @@
       "PowerShell フックでパスによってスクリプトを参照する": "3ab7f3df7bf48ae256bee65c6e7d8b8e61e542af",
       "フックをデバッグ": "d4760d003a58ca9272c38cb738785815488c3223"
     },
-    "lastChanged": "2026-12-17"
+    "lastChanged": "2026-12-18"
   },
   "github-actions": {
     "sections": {
