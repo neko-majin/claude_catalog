@@ -1,5 +1,47 @@
 [
   {
+    "date": "2026-12-19",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "MCP サーバーからのスキル",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "MCP サーバーのスキルを使用する",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP スキルのセキュリティスキャン",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP スキルの利用条件",
+            "type": "changed"
+          },
+          {
+            "heading": "組織で MCP スキルをオンにする",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP スキルのトラブルシューティング",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-18",
     "kind": "docs",
     "docs": [
