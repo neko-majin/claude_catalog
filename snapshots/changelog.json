@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-20",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "MCP スキルの利用条件",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP スキルのトラブルシューティング",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-19",
     "kind": "docs",
     "docs": [

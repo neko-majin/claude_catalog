@@ -136,11 +136,11 @@
       "MCP スキルを名前で検索して呼び出す": "a2f77d2ba413bddf815abd54058db02ebb2b4c93",
       "MCP スキルの承認": "ecf40f260d26fcba5e66d4a9de4dbff9a02015bc",
       "MCP スキルのセキュリティスキャン": "3e84d893210f508a19472ee242f3be5dac9384d3",
-      "MCP スキルの利用条件": "c4db8291bb441f1d11a35689d7ad41daacb5ee9a",
+      "MCP スキルの利用条件": "8ae5453ae95f4e0f2db511a15e4f64974a284e3f",
       "MCP スキルの制限": "2b7edaff5d96f57bc61ede318159fe63c9593be8",
       "組織で MCP スキルをオンにする": "64a5ab3cfa2ff21016ea7a33876bbfeeae740910",
       "プラグインスキルと MCP スキルのどちらを使うかを選択する": "38d302d4dca9667908db80892992f2b63a3e4a8f",
-      "MCP スキルのトラブルシューティング": "a4461ccb4c07c6703b2cc4df5b684c206c056826",
+      "MCP スキルのトラブルシューティング": "7a9c6c08573bbf17807503bd7bc924b623a754a7",
       "MCP ツール検索によるスケーリング": "53b5ca1ea28a11e2d304417bf113747659d299d4",
       "MCP サーバー作成者向けのツール検索": "048fbdb0e426607406c9baf920ab4cb06421df6a",
       "ツール検索を設定する": "6a95159fc4a2407a6ae9a1cada14a769dd120f74",
@@ -150,7 +150,7 @@
       "MCP プロンプトを実行する": "cf74e36e5e04899e06f8cabf65fe052274d2365b",
       "管理対象 MCP 設定": "35d33dd2bad30aa3f683abe2575452f7f01de3f4"
     },
-    "lastChanged": "2026-12-19"
+    "lastChanged": "2026-12-20"
   },
   "settings": {
     "sections": {
