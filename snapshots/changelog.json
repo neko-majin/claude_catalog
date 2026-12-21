@@ -1,5 +1,31 @@
 [
   {
+    "date": "2026-12-21",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "MCP サーバーからのイベントをサブスクライブする",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "PreToolUse",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-20",
     "kind": "docs",
     "docs": [

@@ -84,7 +84,7 @@
       "ツールの動的な更新": "daaa533b7192edbe64b12bead341c0e314568357",
       "自動再接続": "61db6f6dd48184316bb7c55ca7d0253522e2367a",
       "チャネルでメッセージをプッシュする": "01db1c22d53dca88eac734b01370e80b39846af4",
-      "MCP サーバーからのイベントをサブスクライブする": "889051765c4898d490d8e49fcc1f25832653b0ad",
+      "MCP サーバーからのイベントをサブスクライブする": "638976f8fefa6788c33e641a186fa380e616fb74",
       "MCP ツール呼び出しの時間制限": "39193ad7869e1c018986db4d3a49d0a735d51ee6",
       "長いツール呼び出しの自動バックグラウンド化": "46e8555a6a87c3720110f4d4ae15f45b699cbec2",
       "サーバー上で実行される MCP タスク": "76ee04c15f794dcf3a30cc8f5a4cedac1292bfb2",
@@ -150,7 +150,7 @@
       "MCP プロンプトを実行する": "cf74e36e5e04899e06f8cabf65fe052274d2365b",
       "管理対象 MCP 設定": "35d33dd2bad30aa3f683abe2575452f7f01de3f4"
     },
-    "lastChanged": "2026-12-20"
+    "lastChanged": "2026-12-21"
   },
   "settings": {
     "sections": {
@@ -204,7 +204,7 @@
       "UserPromptExpansion": "7621234c349ea1adaaafec57a641b819bfd7bcd5",
       "PreSkillShellCommand": "f085912e14f9418e68c6fe0fff61d09124eb39cf",
       "MessageDisplay": "58fea42f27a9c2f4587bb3ff64ee703139e70a16",
-      "PreToolUse": "f3e016160fa0a655b7de81abd1595aae04bc975c",
+      "PreToolUse": "b95981108fb011ceaa6cb683c18201a99d70ba41",
       "PermissionRequest": "85b1e6cabbfed37f184fd35f10d727ed7f4d98cb",
       "PostToolUse": "49fa8fc881577bd6f2ffb0f3410a0573c9daf2f1",
       "PostToolUseFailure": "484b362ab9664cbc63753ca903ea261fde8b5da2",
@@ -253,7 +253,7 @@
       "PowerShell フックでパスによってスクリプトを参照する": "3ab7f3df7bf48ae256bee65c6e7d8b8e61e542af",
       "フックをデバッグ": "d4760d003a58ca9272c38cb738785815488c3223"
     },
-    "lastChanged": "2026-12-18"
+    "lastChanged": "2026-12-21"
   },
   "github-actions": {
     "sections": {
