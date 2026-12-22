@@ -1,5 +1,253 @@
 [
   {
+    "date": "2026-12-22",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "skills",
+        "label": "スキル",
+        "changes": [
+          {
+            "heading": "claude.ai から同期されたスキル",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP サーバーからのスキル",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルを評価して反復する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "plugins",
+        "label": "プラグイン",
+        "changes": [
+          {
+            "heading": "次のステップ",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "サーバーの管理",
+            "type": "changed"
+          },
+          {
+            "heading": "MCP クライアントランタイム",
+            "type": "changed"
+          },
+          {
+            "heading": "ツールの動的な更新",
+            "type": "changed"
+          },
+          {
+            "heading": "自動再接続",
+            "type": "changed"
+          },
+          {
+            "heading": "チャネルでメッセージをプッシュする",
+            "type": "changed"
+          },
+          {
+            "heading": ".mcp.json での環境変数の展開",
+            "type": "changed"
+          },
+          {
+            "heading": "claude.ai の MCP サーバーを使用する",
+            "type": "changed"
+          },
+          {
+            "heading": "Connector tools の組織コントロール",
+            "type": "changed"
+          },
+          {
+            "heading": "組織で MCP スキルをオンにする",
+            "type": "changed"
+          },
+          {
+            "heading": "ツール検索を設定する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "settings",
+        "label": "設定",
+        "changes": [
+          {
+            "heading": "設定ファイルを編集する",
+            "type": "changed"
+          },
+          {
+            "heading": "壊れた設定ファイルを修正する",
+            "type": "changed"
+          },
+          {
+            "heading": "適用されない設定のトラブルシューティング",
+            "type": "changed"
+          },
+          {
+            "heading": "クラウドセッションの設定",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "フックがどのように解決されるか",
+            "type": "changed"
+          },
+          {
+            "heading": "Matcher パターン",
+            "type": "changed"
+          },
+          {
+            "heading": "フック ハンドラー フィールド",
+            "type": "changed"
+          },
+          {
+            "heading": "パスでフック スクリプトを参照",
+            "type": "changed"
+          },
+          {
+            "heading": "/hooks メニュー",
+            "type": "changed"
+          },
+          {
+            "heading": "共通入力フィールド",
+            "type": "changed"
+          },
+          {
+            "heading": "終了コード出力",
+            "type": "changed"
+          },
+          {
+            "heading": "JSON 出力",
+            "type": "changed"
+          },
+          {
+            "heading": "SessionStart",
+            "type": "changed"
+          },
+          {
+            "heading": "PreSkillShellCommand",
+            "type": "changed"
+          },
+          {
+            "heading": "MessageDisplay",
+            "type": "changed"
+          },
+          {
+            "heading": "PreToolUse",
+            "type": "changed"
+          },
+          {
+            "heading": "PermissionRequest",
+            "type": "changed"
+          },
+          {
+            "heading": "PostToolUse",
+            "type": "changed"
+          },
+          {
+            "heading": "Stop",
+            "type": "changed"
+          },
+          {
+            "heading": "Interrupt",
+            "type": "changed"
+          },
+          {
+            "heading": "PreModelSwitch",
+            "type": "changed"
+          },
+          {
+            "heading": "ElicitationResult",
+            "type": "changed"
+          },
+          {
+            "heading": "プロンプト ベースのフック",
+            "type": "changed"
+          },
+          {
+            "heading": "プロンプト フック設定",
+            "type": "changed"
+          },
+          {
+            "heading": "エージェント フック設定",
+            "type": "changed"
+          },
+          {
+            "heading": "フックをデバッグ",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "github-actions",
+        "label": "GitHub Actions",
+        "changes": [
+          {
+            "heading": "クイックセットアップ",
+            "type": "changed"
+          },
+          {
+            "heading": "インタラクティブモードと自動化モード",
+            "type": "changed"
+          },
+          {
+            "heading": "スキルを実行",
+            "type": "changed"
+          },
+          {
+            "heading": "スケジュールで実行",
+            "type": "changed"
+          },
+          {
+            "heading": "アクション パラメータ",
+            "type": "changed"
+          },
+          {
+            "heading": "CLI 引数を渡す",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "CLI から作成する",
+            "type": "changed"
+          },
+          {
+            "heading": "実行中の権限プロンプト",
+            "type": "changed"
+          },
+          {
+            "heading": "実行が確認なしでアーティファクトを公開する場合",
+            "type": "changed"
+          },
+          {
+            "heading": "環境とネットワークアクセス",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-21",
     "kind": "docs",
     "docs": [
