@@ -172,11 +172,11 @@
       "リストは上書きではなくマージされる": "68796578d83b655bff0f764ae4586574003fddad",
       "優先順位の例": "f535f563612c96d3260cfc9dd41b4a8b820f40c0",
       "適用されない設定のトラブルシューティング": "781228d72f08e052d67877c10a780e4157468ebe",
-      "管理設定の優先順位の例外": "baa7b5c832b4a500010c5e9a1ff267bbc6c5bd9a",
+      "管理設定の優先順位の例外": "071af197bd2da29ce5ead6084d5d97076d8c65eb",
       "クラウドセッションの設定": "d24334d9e86d961c2669cf32b2de6cce2b0104a7",
       "次は何か": "d79934845ceb5e18d5c52a5bd18fa8c762777216"
     },
-    "lastChanged": "2026-12-22"
+    "lastChanged": "2026-12-23"
   },
   "hooks": {
     "sections": {
@@ -204,7 +204,7 @@
       "UserPromptExpansion": "7621234c349ea1adaaafec57a641b819bfd7bcd5",
       "PreSkillShellCommand": "b8526cc582fe2a7901d608d78309ff0fda77199a",
       "MessageDisplay": "22f13cb303eb14176441a63b08bc7b81bf9c4c8f",
-      "PreToolUse": "8dd2619a96ee35e47e7acc0f646a5e196637036b",
+      "PreToolUse": "96368f58aca98593cc2c64a96ee1d591e1838fb3",
       "PermissionRequest": "0015a99cb731994ff5d843ae9870bcfb2e6a5e3d",
       "PostToolUse": "9e6c8d18566238cfd3af61762613d71757a31c2d",
       "PostToolUseFailure": "484b362ab9664cbc63753ca903ea261fde8b5da2",
@@ -253,13 +253,13 @@
       "PowerShell フックでパスによってスクリプトを参照する": "3ab7f3df7bf48ae256bee65c6e7d8b8e61e542af",
       "フックをデバッグ": "3d5feeff9d93c56e5df35abe50ae738d31787cea"
     },
-    "lastChanged": "2026-12-22"
+    "lastChanged": "2026-12-23"
   },
   "github-actions": {
     "sections": {
       "（冒頭）": "017ab35a6d778c6ea279e77e03c8bfd5cf36174b",
       "セットアップ": "3d8fb1c39f042a0cb97242595f2cd318dc988774",
-      "クイックセットアップ": "05abf855d8fdcbf5bad12bce6df627fb71fd4c10",
+      "クイックセットアップ": "4d8759569f07d7d01aa245bd3cfd7956d761a60a",
       "手動セットアップ": "e029dfc5335cd6d165d0ec8925159303522a4c49",
       "組織向けセットアップ": "0e2008db9c08eb635d9a5463ea87c0879ef59e9d",
       "アンインストール": "adf1e3241546f7683a74a695b2d5894de201f998",
@@ -285,7 +285,7 @@
       "ベータ版からアップグレード": "df197d4eddbbb174ddcf9e10170c1c71cafe81fe",
       "次のステップ": "0e7265bfa2a35071be0424b4ebf62bf14825a51b"
     },
-    "lastChanged": "2026-12-22"
+    "lastChanged": "2026-12-23"
   },
   "routines": {
     "sections": {
