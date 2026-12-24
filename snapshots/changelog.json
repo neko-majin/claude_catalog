@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-24",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "plugins",
+        "label": "プラグイン",
+        "changes": [
+          {
+            "heading": "プラグインとは何かを理解する",
+            "type": "changed"
+          },
+          {
+            "heading": "マーケットプレイスからプラグインを取得する",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "フック ライフサイクル",
+            "type": "changed"
+          },
+          {
+            "heading": "フックがどのように解決されるか",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-23",
     "kind": "docs",
     "docs": [

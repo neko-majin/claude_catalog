@@ -56,16 +56,16 @@
   "plugins": {
     "sections": {
       "（冒頭）": "00b54ebe2ef670359800ae32b25cf5e18e26cdf2",
-      "プラグインとは何かを理解する": "dcc223497bf122f9c4d3e03664edd38fd02e91de",
+      "プラグインとは何かを理解する": "b5df982c9c2a785d15dea5f7ab81aff627a06137",
       "プラグインが必要かどうかを判断する": "82bd138ca77af73047e430244457f8e5bf32ad48",
       "有効なプラグインがセッションに追加するもの": "b3347bc2d3a1b18b95fcf9a9b1aa52ee33a45a00",
-      "マーケットプレイスからプラグインを取得する": "a65392d79b763b82aab429ff7190e41f96f4f4a5",
+      "マーケットプレイスからプラグインを取得する": "c261bf01b7e14fdee412e7628782b300681a31dd",
       "インストール済みプラグインをセッションで利用可能にする": "524feccd41d32539cc46df1b60eea5cc7c1646c4",
       "Anthropic のマーケットプレイスをサードパーティのマーケットプレイスから区別する": "2dcc87589a73e4bd5c941914e0201c30f7a9c8dc",
       "インストールスコープを理解する": "bea79bee2549c8288bfefe9d37399aefed216daa",
       "次のステップ": "825ec51dd7f1baeac5e260ed09db41d01d7fb87c"
     },
-    "lastChanged": "2026-12-22"
+    "lastChanged": "2026-12-24"
   },
   "mcp": {
     "sections": {
@@ -181,8 +181,8 @@
   "hooks": {
     "sections": {
       "（冒頭）": "547c0a1602d0be954c7968bcd9a33f5307a66270",
-      "フック ライフサイクル": "7fbf862964171e364778e01cb3ee6b4e12e30ba7",
-      "フックがどのように解決されるか": "2f9fc67f5955bd53ab60b42b24f3a84147148280",
+      "フック ライフサイクル": "b4dc3b5037b0a2fb455a91f4bc0ca19392ab82fb",
+      "フックがどのように解決されるか": "44dc87e6ad5cac0081d05e79b81c436344b98f93",
       "設定": "3c917fee3fff4437bbd785bc1ff7c201e951c7e2",
       "フック位置": "7c87db3436422e0558a5e20c9e200318c5f8615b",
       "Matcher パターン": "2de42180b88bb33f779afff4e80f9a89b7a948d9",
@@ -253,7 +253,7 @@
       "PowerShell フックでパスによってスクリプトを参照する": "3ab7f3df7bf48ae256bee65c6e7d8b8e61e542af",
       "フックをデバッグ": "3d5feeff9d93c56e5df35abe50ae738d31787cea"
     },
-    "lastChanged": "2026-12-23"
+    "lastChanged": "2026-12-24"
   },
   "github-actions": {
     "sections": {
