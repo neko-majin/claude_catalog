@@ -1,5 +1,61 @@
 [
   {
+    "date": "2026-12-28",
+    "kind": "docs",
+    "docs": [
+      {
+        "key": "mcp",
+        "label": "MCP",
+        "changes": [
+          {
+            "heading": "リモート MCP サーバーで認証する",
+            "type": "changed"
+          },
+          {
+            "heading": "セッションから MCP サーバーにサインインする",
+            "type": "added"
+          },
+          {
+            "heading": "サーバーがトークンを拒否した後に再度サインインする",
+            "type": "added"
+          },
+          {
+            "heading": "MCP サーバーからサインアウトする",
+            "type": "added"
+          },
+          {
+            "heading": "OAuth メタデータ検出を上書きする",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "hooks",
+        "label": "Hooks",
+        "changes": [
+          {
+            "heading": "ConfigChange",
+            "type": "changed"
+          }
+        ]
+      },
+      {
+        "key": "routines",
+        "label": "Routines",
+        "changes": [
+          {
+            "heading": "スケジュールタスクを作成する",
+            "type": "changed"
+          },
+          {
+            "heading": "Web から作成する",
+            "type": "changed"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "date": "2026-12-26",
     "kind": "docs",
     "docs": [

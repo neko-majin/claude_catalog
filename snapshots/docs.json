@@ -99,11 +99,14 @@
       "実践的な例": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
       "例：コードレビューのために GitHub に接続する": "683b0467197fffd866dda9c18bdfbd2066ce4d91",
       "例：PostgreSQL データベースをクエリする": "67cbb1202f42d2b8729cad43b8feeb7e8e85e7ce",
-      "リモート MCP サーバーで認証する": "332eacad058efdaa8c8ff549fd45a6b014d15ca2",
+      "リモート MCP サーバーで認証する": "0ac8e91664848b9900695897871510d00866e524",
+      "セッションから MCP サーバーにサインインする": "26bb1e750d7f65d6c97fbfa2e0aec7eb1d121b27",
       "コマンドラインから認証する": "b1f5c19128cfdf79ddd2ebbf4c64d69ce86c539b",
+      "サーバーがトークンを拒否した後に再度サインインする": "2fbea8181b7396f3359c433a4e3fbf4bc82c5d2a",
+      "MCP サーバーからサインアウトする": "690a05e1f71a85eac779b95ee31049238fc76966",
       "固定 OAuth コールバックポートを使用する": "2e9712786c4386e9e4b591413c7331c62388a7b6",
       "事前設定された OAuth 認証情報を使用する": "15fa1c456a2726ffec741278fdc5598ad4eaf0bc",
-      "OAuth メタデータ検出を上書きする": "f63d1c37c5ba2d4da8183460577f345321e80eb9",
+      "OAuth メタデータ検出を上書きする": "ac5540a15ceaabe58a50aedd7a2c88fec495f5b4",
       "OAuth スコープを制限する": "c6a0eab5d92ba0486c4988a5d9ea4c68768d62f2",
       "認証プロキシの背後にあるサーバーで OAuth を使用する": "e0311f272ffdf33f0947189e763fb50a65e837d7",
       "カスタム認証に動的ヘッダーを使用する": "e6cdd913517b88ebc9cd3dec76c118d854105da9",
@@ -150,7 +153,7 @@
       "MCP プロンプトを実行する": "cf74e36e5e04899e06f8cabf65fe052274d2365b",
       "管理対象 MCP 設定": "35d33dd2bad30aa3f683abe2575452f7f01de3f4"
     },
-    "lastChanged": "2026-12-26"
+    "lastChanged": "2026-12-28"
   },
   "settings": {
     "sections": {
@@ -219,7 +222,7 @@
       "StopFailure": "8ec32b47c9faecc3e09c27b180637899598a9939",
       "Interrupt": "9ba0ff061e5878b98bf75d8f372fc7dddd371986",
       "TeammateIdle": "8ed36b78c592905b0dee62457ce2afa7102b459e",
-      "ConfigChange": "1d6b3c9aa7354cfbca03a65c5032d4bad0143455",
+      "ConfigChange": "9542e61f895f58f43d2dc3c810e23c576ec3669e",
       "CwdChanged": "7f887d841fb670250691dcc0fa35f69187e0346d",
       "DirectoryAdded": "e9406852444ea42bb60034788d0f01e247d8a9e7",
       "FileChanged": "a3031b88163dfae681716a6dfcec0ccf45c0abab",
@@ -253,7 +256,7 @@
       "PowerShell フックでパスによってスクリプトを参照する": "3ab7f3df7bf48ae256bee65c6e7d8b8e61e542af",
       "フックをデバッグ": "3d5feeff9d93c56e5df35abe50ae738d31787cea"
     },
-    "lastChanged": "2026-12-24"
+    "lastChanged": "2026-12-28"
   },
   "github-actions": {
     "sections": {
@@ -291,8 +294,8 @@
     "sections": {
       "（冒頭）": "83710086f71088ef2a4985faf896afeb5ddc124c",
       "ユースケースの例": "dbe1bbc1bc744784a51721fe5ea95ce019e663af",
-      "スケジュールタスクを作成する": "b68cfc16a1a3215a8665ec7518163d0310f0c5b7",
-      "Web から作成する": "e2ffb350b5d39a0158e4012939a5c4d1177c9419",
+      "スケジュールタスクを作成する": "ccdb56d8ac06fe2f027412a82d6b859cd8c60b8c",
+      "Web から作成する": "fdb23179b59bc30bbadf3960661e5633cdea88e3",
       "CLI から作成する": "dfc32da48f98e22000cdd9bca5b61f953a313b2c",
       "トリガーを設定する": "8af1541f65899ec7cc07e1135651cec879ecdb87",
       "スケジュールトリガーを追加する": "906251e247bcca7e7b946636d8ae039a916f333f",
@@ -316,7 +319,7 @@
       "History の下に表示される警告": "337b6120a3f7fa2c15288d975ca3447023214d84",
       "関連リソース": "fbdf159332f0a1f6e7830c076a23fa25153ac282"
     },
-    "lastChanged": "2026-12-26"
+    "lastChanged": "2026-12-28"
   },
   "slack": {
     "sections": {
