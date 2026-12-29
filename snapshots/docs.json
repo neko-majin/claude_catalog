@@ -42,7 +42,7 @@
       "skill-creator でエバルを実行する": "7722d06bb6be18eaf232eca9022d201c96a12b50",
       "スキルを共有する": "0cecdf2c1bd25ecc0f691b63afc502567e4e5a65",
       "トラブルシューティング": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
-      "スキルがトリガーされない": "f6517b50bd69be6612f3a887d23c53b746a73996",
+      "スキルがトリガーされない": "307a972f9d90f43a3b2d9ba5233bf9041fb16a64",
       "スキルのパスが一致しない": "d7380c05102a0a64006dd52febfb081038985ce3",
       "スキルが頻繁にトリガーされる": "c73ba82ce7a6f7865bf666b0fabc711de61e0fe6",
       "Claude がスキルに従わなくなる": "00ff6901b9ba270c04690d3219816b635f19c0ce",
@@ -51,7 +51,7 @@
       "個人スキルが消えた": "94fc1e350176fc71a12bfd2d5c306879d045b038",
       "関連リソース": "af08af9ba3f2e23ababff8c7a0f7c6c4086553c5"
     },
-    "lastChanged": "2026-12-22"
+    "lastChanged": "2026-12-29"
   },
   "plugins": {
     "sections": {
@@ -71,7 +71,7 @@
     "sections": {
       "（冒頭）": "ef7340f2fed0c97a61c58ac4c7ff04932628c846",
       "MCP でできること": "ad902a2d2e09fd7ef9b9d4ccf0edf1c3970ba9b2",
-      "MCP サーバーを検索してビルドする": "4ba73b5740775d799276b9a5a174366a19b1c0a3",
+      "MCP サーバーを検索してビルドする": "0949efc7d17a4d2cfe950326cca78f7190045cf6",
       "MCP サーバーのインストール": "4be07a941e555f141f764f9584d51d654e3368cc",
       "オプション 1: リモート HTTP サーバーを追加する": "25bab28de846f0e673836236713a0055108305d5",
       "オプション 2: リモート SSE サーバーを追加する": "d7e9b48cff971371263da55e9327af35312a5c6d",
@@ -141,7 +141,7 @@
       "MCP スキルのセキュリティスキャン": "3e84d893210f508a19472ee242f3be5dac9384d3",
       "MCP スキルの利用条件": "8ae5453ae95f4e0f2db511a15e4f64974a284e3f",
       "MCP スキルの制限": "2b7edaff5d96f57bc61ede318159fe63c9593be8",
-      "組織で MCP スキルをオンにする": "4bea3615e73fb018dfc0bf3ec9f087b82d4115cd",
+      "組織で MCP スキルをオンにする": "cb8c2252a2fc992a3572f3af5f2ba3b50c3ae9b5",
       "プラグインスキルと MCP スキルのどちらを使うかを選択する": "38d302d4dca9667908db80892992f2b63a3e4a8f",
       "MCP スキルのトラブルシューティング": "7a9c6c08573bbf17807503bd7bc924b623a754a7",
       "MCP ツール検索によるスケーリング": "53b5ca1ea28a11e2d304417bf113747659d299d4",
@@ -153,7 +153,7 @@
       "MCP プロンプトを実行する": "cf74e36e5e04899e06f8cabf65fe052274d2365b",
       "管理対象 MCP 設定": "35d33dd2bad30aa3f683abe2575452f7f01de3f4"
     },
-    "lastChanged": "2026-12-28"
+    "lastChanged": "2026-12-29"
   },
   "settings": {
     "sections": {
@@ -226,7 +226,7 @@
       "CwdChanged": "7f887d841fb670250691dcc0fa35f69187e0346d",
       "DirectoryAdded": "e9406852444ea42bb60034788d0f01e247d8a9e7",
       "FileChanged": "a3031b88163dfae681716a6dfcec0ccf45c0abab",
-      "WorktreeCreate": "fbb802f8231a134f921f9eb3d4371c603401cded",
+      "WorktreeCreate": "4bb5db27e63543a700610b21da5a1416bf8ec40b",
       "WorktreeRemove": "94fd378f31ed90882e7dcaa43cfcab4d7840ef67",
       "PreCompact": "200a564fce443e23cc9eaf79275435a3087e218c",
       "PostCompact": "09f26bfe671e012c3cfd6485bb65b642b1015beb",
@@ -256,7 +256,7 @@
       "PowerShell フックでパスによってスクリプトを参照する": "3ab7f3df7bf48ae256bee65c6e7d8b8e61e542af",
       "フックをデバッグ": "3d5feeff9d93c56e5df35abe50ae738d31787cea"
     },
-    "lastChanged": "2026-12-28"
+    "lastChanged": "2026-12-29"
   },
   "github-actions": {
     "sections": {
@@ -292,7 +292,7 @@
   },
   "routines": {
     "sections": {
-      "（冒頭）": "83710086f71088ef2a4985faf896afeb5ddc124c",
+      "（冒頭）": "895795b47e1784f49401a310323a2b6b973af962",
       "ユースケースの例": "dbe1bbc1bc744784a51721fe5ea95ce019e663af",
       "スケジュールタスクを作成する": "ccdb56d8ac06fe2f027412a82d6b859cd8c60b8c",
       "Web から作成する": "fdb23179b59bc30bbadf3960661e5633cdea88e3",
@@ -319,7 +319,7 @@
       "History の下に表示される警告": "337b6120a3f7fa2c15288d975ca3447023214d84",
       "関連リソース": "fbdf159332f0a1f6e7830c076a23fa25153ac282"
     },
-    "lastChanged": "2026-12-28"
+    "lastChanged": "2026-12-29"
   },
   "slack": {
     "sections": {
